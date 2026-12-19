@@ -15,7 +15,7 @@ const About = () => {
         About <span className="text-[#7303a7]">Me</span>
       </h2>
 
-      <div className="mx-auto mt-14 max-w-225">
+      <div className="mx-auto mt-14 max-w-300">
         <h3 className="text-[2.2rem] md:text-[2.8rem] font-bold text-[#1b1b1b]">
           I'm Tanuj Gupta
         </h3>

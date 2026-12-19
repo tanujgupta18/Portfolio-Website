@@ -70,7 +70,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative flex min-h-screen flex-wrap items-center px-[6%] md:px-[10%] pt-40 pb-16"
+      className="relative flex min-h-[85vh] flex-wrap items-center px-[6%] md:px-[10%] pt-28 pb-10"
     >
       {/* Left */}
       <motion.div
@@ -97,7 +97,7 @@ const Hero = () => {
               behavior: "smooth",
             })
           }
-          className="inline-flex w-fit items-center gap-3 rounded-full bg-[#2506ad] px-8 md:px-10 py-5.2 md:py-5.6 text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#1c0488] cursor-pointer"
+          className="inline-flex w-fit items-center gap-3 rounded-full bg-[#2506ad] px-8 md:px-10 py-6 md:py-7 text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#1c0488] cursor-pointer"
         >
           <span className="text-[1.5rem] md:text-[1.7rem] font-semibold">
             About Me
@@ -108,14 +108,14 @@ const Hero = () => {
 
         {/* Social Links */}
         <div>
-          <ul className="flex flex-wrap justify-center gap-3.5 md:justify-start">
+          <ul className="flex flex-wrap justify-center gap-5 md:justify-start">
             {socialLinks.map(({ icon: Icon, link, hover }, index) => (
               <li key={index}>
                 <a
                   href={link}
                   target="_blank"
                   rel="noreferrer"
-                  className={`flex items-center justify-center w-10 h-10 md:w-11 md:h-11 rounded-full bg-[#09011b] text-[#00d9ff] text-[2rem] transition hover:text-white ${hover}`}
+                  className={`flex items-center justify-center w-12 h-12 md:w-13 md:h-13 rounded-full bg-[#09011b] text-[#00d9ff] text-[1.6rem] transition hover:text-white ${hover}`}
                 >
                   <Icon />
                 </a>
@@ -136,7 +136,7 @@ const Hero = () => {
           src={assets.hero}
           alt="hero"
           draggable={false}
-          className="mx-auto mt-12 w-[75%] max-w-85 rounded-full shadow-[0_2px_10px_rgba(0,0,0,0.25)] transition-all duration-300 hover:shadow-[0_8px_20px_rgba(0,0,0,0.35)] md:ml-24 md:mt-0 md:w-[70%] md:max-w-125"
+          className="mx-auto mt-12 w-[80%] max-w-100 rounded-full shadow-[0_2px_10px_rgba(0,0,0,0.25)] transition-all duration-300 hover:shadow-[0_8px_20px_rgba(0,0,0,0.35)] md:ml-24 md:mt-0 md:w-[78%] md:max-w-150"
         />
       </motion.div>
     </section>
