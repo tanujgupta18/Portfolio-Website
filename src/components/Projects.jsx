@@ -72,7 +72,7 @@ const Projects = () => {
             <img
               src={assets[project.image]}
               alt={project.title}
-              className="h-[220px] md:h-[240px] w-full object-cover transition duration-[1200ms] hover:scale-[1.04]"
+              className="h-55 md:h-60 w-full object-cover transition duration-1200 hover:scale-[1.04]"
             />
 
             <div className="p-6 md:p-8">

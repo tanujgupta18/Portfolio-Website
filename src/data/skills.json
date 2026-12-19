@@ -54,5 +54,17 @@
   {
     "name": "Git",
     "icon": "https://img.icons8.com/?size=48&id=20906&format=png&color=000000"
+  },
+  {
+    "name": "FastAPI",
+    "icon": "https://cdn.simpleicons.org/fastapi/009688"
+  },
+  {
+    "name": "LangChain",
+    "icon": "https://cdn.simpleicons.org/langchain/1C3C3C"
+  },
+  {
+    "name": "PostgreSQL",
+    "icon": "https://img.icons8.com/color/48/000000/postgreesql.png"
   }
 ]

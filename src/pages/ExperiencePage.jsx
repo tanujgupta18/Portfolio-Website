@@ -13,7 +13,7 @@ const ExperiencePage = () => {
           <span className="text-[#7303a7]">Experience</span>
         </h1>
 
-        <p className="mx-auto mt-5 max-w-[720px] text-[1.4rem] md:text-[1.6rem] leading-[1.9] text-[#555]">
+        <p className="mx-auto mt-5 max-w-180 text-[1.4rem] md:text-[1.6rem] leading-[1.9] text-[#555]">
           My professional journey through internships, development and
           real-world product experiences.
         </p>

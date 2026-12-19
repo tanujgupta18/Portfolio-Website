@@ -1,9 +1,25 @@
 [
   {
+    "company": "Quokka Labs",
+    "role": "Software Engineer Intern",
+    "location": "Noida",
+    "duration": "Sept 2026 - Present",
+
+    "description": [
+      "Built an AI-powered company knowledge chatbot using Python, FastAPI, LangChain, RAG, embeddings, and vector databases, with Langfuse for LLM observability.",
+
+      "Developed an internal LMS platform to support employee learning and training.",
+
+      "Working as a Frontend Developer on a client project using React.js and Tailwind CSS."
+    ],
+
+    "tech": ["Python", "FastAPI", "LangChain", "React.js"]
+  },
+  {
     "company": "Grorapid Labs",
     "role": "Full Stack Developer Intern",
     "location": "Gurugram, Haryana",
-    "duration": "June 2026 - Present",
+    "duration": "June 2026 - Sept 2026",
 
     "description": [
       "Developed Chrome Extensions to automate repetitive client workflows and improve efficiency.",
@@ -11,7 +27,7 @@
       "Managed and optimized the EV Hair WordPress website, implementing responsive UI and performance improvements."
     ],
 
-    "tech": ["TypeScript", "JavaScript", "Wordpress"]
+    "tech": ["TypeScript", "JavaScript", "Wordpress", "HubSpot"]
   },
 
   {

@@ -1,4 +1,3 @@
-import React from "react";
 import Hero from "../components/Hero";
 import About from "../components/About";
 import Skills from "../components/Skills";
@@ -13,9 +12,9 @@ const Home = () => {
       <Hero />
       <About />
       <Skills />
-      <Education />
-      <Projects />
       <Experience />
+      <Projects />
+      <Education />
       <Contact />
     </div>
   );

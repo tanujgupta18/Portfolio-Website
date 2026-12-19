@@ -65,7 +65,7 @@ const Contact = () => {
           <img
             src={assets.contact}
             alt="contact"
-            className="w-[60%] md:w-[80%] max-w-[360px] object-contain"
+            className="w-[60%] md:w-[80%] max-w-90 object-contain"
           />
         </div>
 

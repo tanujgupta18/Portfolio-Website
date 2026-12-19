@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import {
   FaGithub,
-  FaLinkedin,
   FaInstagram,
   FaTwitter,
   FaArrowUp,
@@ -68,13 +67,13 @@ const Footer = () => {
             <img
               src={assets.logo}
               alt="logo"
-              className="w-[40px] brightness-0 invert opacity-95"
+              className="w-10 brightness-0 invert opacity-95"
             />
 
             <h2 className="text-[2.4rem] font-bold">Tanuj</h2>
           </div>
 
-          <p className="mt-6 max-w-[38rem] text-[1.5rem] leading-[1.9] text-[#b8bfd1]">
+          <p className="mt-6 max-w-152 text-[1.5rem] leading-[1.9] text-[#b8bfd1]">
             Building modern web applications, automation tools, and meaningful
             digital experiences.
           </p>
@@ -112,7 +111,7 @@ const Footer = () => {
                   href={social.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex h-[4.8rem] w-[4.8rem] items-center justify-center rounded-full bg-[#111944] text-[1.9rem] text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#2506ad]"
+                  className="flex h-19.2 w-19.2 items-center justify-center rounded-full bg-[#111944] text-[1.9rem] text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#2506ad]"
                 >
                   <Icon />
                 </a>
@@ -132,7 +131,7 @@ const Footer = () => {
               behavior: "smooth",
             })
           }
-          className="fixed bottom-6 right-5 md:bottom-8 md:right-8 flex h-[4.8rem] w-[4.8rem] md:h-[5.5rem] md:w-[5.5rem] items-center justify-center rounded-full bg-[#2506ad] text-[1.4rem] md:text-[1.5rem] text-white shadow-[0_10px_30px_rgba(37,6,173,0.35)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.08] cursor-pointer"
+          className="fixed bottom-6 right-5 md:bottom-8 md:right-8 flex h-19.2 w-19.2 md:h-22 md:w-22 items-center justify-center rounded-full bg-[#2506ad] text-[1.4rem] md:text-[1.5rem] text-white shadow-[0_10px_30px_rgba(37,6,173,0.35)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.08] cursor-pointer"
         >
           <FaArrowUp />
         </button>
