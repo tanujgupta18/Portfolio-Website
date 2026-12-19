@@ -1,4 +1,3 @@
-import React from "react";
 import { motion } from "framer-motion";
 import skills from "../data/skills.json";
 import { FaLaptopCode } from "react-icons/fa";
@@ -58,12 +57,12 @@ const Skills = () => {
             <motion.div
               variants={item}
               key={skill.name}
-              className="rounded-4xl border border-[#2f4db5] bg-[#11256de3] p-8 text-center shadow-[0_10px_25px_rgba(0,0,0,0.18)] transition-all duration-300 hover:-translate-y-2 hover:border-[#4c74ff] hover:bg-[#18338f] hover:shadow-[0_18px_45px_rgba(34,90,255,0.18)]"
+              className="rounded-4xl border border-white/10 bg-white/6 p-8 text-center shadow-[0_10px_25px_rgba(0,0,0,0.25)] backdrop-blur-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#4c74ff] hover:bg-[#18338f] hover:shadow-[0_18px_45px_rgba(34,90,255,0.25)]"
             >
               <img
                 src={skill.icon}
                 alt={skill.name}
-                className="mx-auto h-[50px] w-[50px] md:h-[58px] md:w-[58px] object-contain"
+                className="mx-auto h-12.5 w-12.5 md:h-14.5 md:w-14.5 object-contain"
               />
 
               <h3 className="mt-6 text-[1.7rem] font-medium text-white">

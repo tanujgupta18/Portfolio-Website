@@ -15,25 +15,26 @@ const About = () => {
         About <span className="text-[#7303a7]">Me</span>
       </h2>
 
-      <div className="mx-auto mt-14 max-w-[900px]">
+      <div className="mx-auto mt-14 max-w-225">
         <h3 className="text-[2.2rem] md:text-[2.8rem] font-bold text-[#1b1b1b]">
           I'm Tanuj Gupta
         </h3>
 
         <p className="mt-3 text-[1.6rem] md:text-[1.8rem] font-semibold text-[#011aff]">
-          Full Stack Developer
+          Full Stack Developer &bull; 1.5+ Years Experience
         </p>
 
-        <p className="mt-8 text-[1.5rem] md:text-[1.6rem] leading-[2] text-[#444]">
+        <p className="mt-8 text-[1.5rem] md:text-[1.6rem] leading-loose text-[#444]">
           Full Stack Developer passionate about building modern web
-          applications, automation tools, and practical digital solutions with
-          clean and user-focused interfaces.
+          applications, AI-integrated tools, automation tools, and practical
+          digital solutions with clean and user-focused interfaces.
         </p>
 
-        <p className="mt-6 text-[1.5rem] md:text-[1.6rem] leading-[2] text-[#444]">
+        <p className="mt-6 text-[1.5rem] md:text-[1.6rem] leading-loose text-[#444]">
           Experienced with React.js, TypeScript, Node.js, Django, PostgreSQL,
-          WordPress, and Chrome Extension Development. I enjoy turning ideas
-          into reliable, scalable, and easy-to-use products.
+          WordPress, and Chrome Extension Development, along with AI
+          integrations using Python, FastAPI, LangChain, and RAG pipelines. I
+          enjoy turning ideas into reliable, scalable, and easy-to-use products.
         </p>
 
         <div className="mt-10 flex flex-col gap-4">

@@ -19,7 +19,7 @@ const ProjectsPage = () => {
           <span className="text-[#ffe600]">Projects</span>
         </h1>
 
-        <p className="mx-auto mt-5 max-w-[700px] text-[1.4rem] md:text-[1.6rem] leading-[1.9] text-[#d3d3d3]">
+        <p className="mx-auto mt-5 max-w-175 text-[1.4rem] md:text-[1.6rem] leading-[1.9] text-[#d3d3d3]">
           A collection of projects focused on Full-Stack Development,
           Automation, Chrome Extensions and scalable web applications.
         </p>
@@ -34,7 +34,7 @@ const ProjectsPage = () => {
             <img
               src={assets[project.image]}
               alt={project.title}
-              className="h-[220px] md:h-[240px] w-full object-cover"
+              className="h-55 md:h-60 w-full object-cover"
             />
 
             <div className="p-6 md:p-8">
@@ -84,7 +84,7 @@ const ProjectsPage = () => {
           <FaArrowLeft />
           Back
         </button>
-        <div className="absolute bottom-0 left-0 h-[140px] w-full bg-gradient-to-b from-transparent to-[#000031]" />
+        <div className="absolute bottom-0 left-0 h-35 w-full bg-gradient-to-b from-transparent to-[#000031]" />
       </div>
     </section>
   );

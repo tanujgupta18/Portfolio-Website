@@ -69,30 +69,30 @@ const Education = () => {
         viewport={{ once: true }}
         className="mt-14 flex flex-col gap-8"
       >
-        {education.map((item) => (
-          <div
+        {education.map((edu) => (
+          <motion.div
             variants={item}
-            key={item.degree}
+            key={edu.degree}
             className="rounded-4xl bg-white p-7 md:p-10 shadow-[0_5px_18px_rgba(0,0,0,0.10)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_28px_rgba(0,0,0,0.12)]"
           >
-            <h3 className="text-[1.8rem] md:text-[2.4rem] font-bold text-[#012970] leading-[1.5]">
-              {item.degree}
+            <h3 className="text-[1.8rem] md:text-[2.4rem] font-bold text-[#012970] leading-normal">
+              {edu.degree}
             </h3>
 
             <p className="mt-4 text-[1.5rem] md:text-[1.8rem] font-semibold text-[#444] leading-[1.7]">
-              {item.institute}
+              {edu.institute}
             </p>
 
             <div className="mt-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
               <p className="text-[1.5rem] md:text-[1.6rem] font-bold text-[#226d00]">
-                {item.duration}
+                {edu.duration}
               </p>
 
               <span className="w-fit rounded-full bg-[#7303a7] px-5 py-2 text-[1.2rem] md:text-[1.3rem] font-semibold text-white">
-                {item.status}
+                {edu.status}
               </span>
             </div>
-          </div>
+          </motion.div>
         ))}
       </motion.div>
     </motion.section>

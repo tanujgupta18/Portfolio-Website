@@ -7,9 +7,9 @@ const navItems = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
   { name: "Skills", href: "#skills" },
-  { name: "Education", href: "#education" },
-  { name: "Projects", href: "#projects" },
   { name: "Experience", href: "#experience" },
+  { name: "Projects", href: "#projects" },
+  { name: "Education", href: "#education" },
   { name: "Contact", href: "#contact" },
 ];
 
@@ -48,9 +48,9 @@ const Navbar = () => {
       "home",
       "about",
       "skills",
-      "education",
-      "projects",
       "experience",
+      "projects",
+      "education",
       "contact",
     ];
 
@@ -74,7 +74,7 @@ const Navbar = () => {
   }, []);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-[1000] flex items-center justify-between h-[6.5rem] px-[10%] bg-white shadow-[0_1px_4px_rgba(146,161,176,0.3)]">
+    <header className="fixed top-0 left-0 right-0 z-1000 flex items-center justify-between h-26 px-[10%] bg-white shadow-[0_1px_4px_rgba(146,161,176,0.3)]">
       {/* Logo */}
       <button
         onClick={() => navigate("/")}
@@ -83,7 +83,7 @@ const Navbar = () => {
         <img
           src={assets.logo}
           alt="logo"
-          className="w-[30px] h-[35px] object-contain"
+          className="w-7.5 h-8.75 object-contain"
         />
 
         <span>Tanuj</span>
@@ -95,9 +95,9 @@ const Navbar = () => {
             <li key={item.name} className="ml-10">
               <button
                 onClick={() => handleNavigate(item.href)}
-                className={`text-[1.6rem] font-semibold tracking-[0.04rem] cursor-pointer border-b-[3px] transition-[padding,color,border-color] duration-200 ease-out hover:text-[#011aff] hover:border-[#011aff] hover:pb-[5px] ${
+                className={`text-[1.6rem] font-semibold tracking-[0.04rem] cursor-pointer border-b-0.75 transition-[padding,color,border-color] duration-200 ease-out hover:text-[#011aff] hover:border-[#011aff] hover:pb-1.25 ${
                   activeSection === item.name
-                    ? "text-[#011aff] border-[#011aff] pb-[5px]"
+                    ? "text-[#011aff] border-[#011aff] pb-1.25"
                     : "text-[#0e2431] border-transparent pb-0"
                 }`}
               >
@@ -110,7 +110,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       <nav
-        className={`absolute top-[6.5rem] left-0 w-full h-[calc(100vh-6.5rem)] bg-[#0e0f31] transition-all duration-300 md:hidden ${
+        className={`absolute top-26 left-0 w-full h-[calc(100vh-6.5rem)] bg-[#0e0f31] transition-all duration-300 md:hidden ${
           open ? "translate-x-0 opacity-100" : "-translate-x-full opacity-0"
         }`}
       >
@@ -119,7 +119,7 @@ const Navbar = () => {
             <li key={item.name}>
               <button
                 onClick={() => handleNavigate(item.href)}
-                className={`block rounded-lg px-5 py-4 text-[2rem] cursor-pointer border-l-[5px] transition-[padding,color,border-color] duration-200 ease-out hover:text-[#011aff] hover:border-[#011aff] hover:pl-8 ${
+                className={`block rounded-lg px-5 py-4 text-[2rem] cursor-pointer border-l-1.25 transition-[padding,color,border-color] duration-200 ease-out hover:text-[#011aff] hover:border-[#011aff] hover:pl-8 ${
                   activeSection === item.name
                     ? "text-[#011aff] border-[#011aff] pl-8"
                     : "text-white border-transparent pl-5"
