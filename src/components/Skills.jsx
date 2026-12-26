@@ -62,6 +62,7 @@ const Skills = () => {
               <img
                 src={skill.icon}
                 alt={skill.name}
+                loading="lazy"
                 className="mx-auto h-12.5 w-12.5 md:h-14.5 md:w-14.5 object-contain"
               />
 
