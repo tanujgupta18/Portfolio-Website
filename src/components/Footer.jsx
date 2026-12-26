@@ -1,10 +1,5 @@
 import { useEffect, useState } from "react";
-import {
-  FaGithub,
-  FaInstagram,
-  FaTwitter,
-  FaArrowUp,
-} from "react-icons/fa";
+import { FaGithub, FaInstagram, FaTwitter, FaArrowUp } from "react-icons/fa";
 import { FaLinkedinIn, FaDev } from "react-icons/fa6";
 import { assets } from "../assets/assets";
 
@@ -111,7 +106,7 @@ const Footer = () => {
                   href={social.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex h-19.2 w-19.2 items-center justify-center rounded-full bg-[#111944] text-[1.9rem] text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#2506ad]"
+                  className="flex h-16 w-16 items-center justify-center rounded-full bg-[#111944] text-[1.9rem] text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#2506ad]"
                 >
                   <Icon />
                 </a>
@@ -126,12 +121,8 @@ const Footer = () => {
 
       {showTop && (
         <button
-          onClick={() =>
-            document.getElementById("home")?.scrollIntoView({
-              behavior: "smooth",
-            })
-          }
-          className="fixed bottom-6 right-5 md:bottom-8 md:right-8 flex h-19.2 w-19.2 md:h-22 md:w-22 items-center justify-center rounded-full bg-[#2506ad] text-[1.4rem] md:text-[1.5rem] text-white shadow-[0_10px_30px_rgba(37,6,173,0.35)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.08] cursor-pointer"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          className="fixed bottom-6 right-5 md:bottom-8 md:right-8 flex h-18 w-18 md:h-22 md:w-22 items-center justify-center rounded-full bg-[#2506ad] text-[1.4rem] md:text-[1.5rem] text-white shadow-[0_10px_30px_rgba(37,6,173,0.35)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.08] cursor-pointer"
         >
           <FaArrowUp />
         </button>

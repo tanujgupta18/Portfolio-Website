@@ -89,7 +89,7 @@ const Navbar = () => {
         <span>Tanuj</span>
       </button>
       {/* Desktop Navbar */}
-      <nav className="hidden md:block">
+      <nav className="hidden lg:block">
         <ul className="flex items-center">
           {navItems.map((item) => (
             <li key={item.name} className="ml-10">
@@ -110,7 +110,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       <nav
-        className={`absolute top-26 left-0 w-full h-[calc(100vh-6.5rem)] bg-[#0e0f31] transition-all duration-300 md:hidden ${
+        className={`absolute top-26 left-0 w-full h-[calc(100dvh-6.5rem)] overflow-y-auto bg-[#0e0f31] transition-all duration-300 lg:hidden ${
           open ? "translate-x-0 opacity-100" : "-translate-x-full opacity-0"
         }`}
       >
@@ -134,7 +134,8 @@ const Navbar = () => {
       {/* Mobile Toggle */}
       <button
         onClick={() => setOpen(!open)}
-        className="md:hidden text-[2.8rem] text-[#18023f] cursor-pointer"
+        aria-label="Toggle menu"
+        className="lg:hidden text-[2.8rem] text-[#18023f] cursor-pointer"
       >
         {open ? <HiX /> : <HiMenu />}
       </button>
