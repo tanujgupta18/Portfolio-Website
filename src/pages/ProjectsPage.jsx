@@ -34,7 +34,8 @@ const ProjectsPage = () => {
             <img
               src={assets[project.image]}
               alt={project.title}
-              className="h-55 md:h-60 w-full object-cover"
+              loading="lazy"
+              className="h-55 md:h-60 w-full bg-white/10 object-cover"
             />
 
             <div className="p-6 md:p-8">

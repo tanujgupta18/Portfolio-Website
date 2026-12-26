@@ -2,6 +2,7 @@ import experience from "../data/experience.json";
 import { FaBriefcase, FaMapMarkerAlt } from "react-icons/fa";
 import { HiArrowRight } from "react-icons/hi";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 const Experience = () => {
   const container = {
@@ -106,13 +107,13 @@ const Experience = () => {
       </motion.div>
       {experience.length > 2 && (
         <div className="mt-20 flex justify-center">
-          <a
-            href="/experience"
+          <Link
+            to="/experience"
             className="inline-flex items-center gap-3 rounded-full bg-[#2506ad] px-8 md:px-12 py-4 md:py-5 text-[1.4rem] md:text-[1.6rem] font-semibold text-white transition-all duration-300 hover:scale-[1.05] hover:bg-[#1b0480]"
           >
             View All
             <HiArrowRight className="text-[1.8rem] md:text-[2rem]" />
-          </a>
+          </Link>
         </div>
       )}
     </motion.section>

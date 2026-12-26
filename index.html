@@ -2,12 +2,39 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+    />
     <title>Portfolio | Tanuj Gupta</title>
+    <style>
+      /* Shown until React mounts and replaces the content of #root */
+      .sk-nav { height: 65px; box-shadow: 0 1px 4px rgba(146, 161, 176, 0.3); background: #fff; }
+      .sk-body { display: flex; flex-direction: column; gap: 20px; padding: 72px 10%; }
+      .sk { height: 18px; border-radius: 10px; background: #e3e6ee; animation: sk 1.2s ease-in-out infinite; }
+      .sk-title { width: min(420px, 90%); height: 56px; }
+      .sk-line { width: min(320px, 70%); }
+      .sk-button { width: 160px; height: 48px; border-radius: 999px; }
+      @keyframes sk { 50% { opacity: 0.5; } }
+      @media (prefers-reduced-motion: reduce) { .sk { animation: none; } }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div aria-hidden="true">
+        <div class="sk-nav"></div>
+        <div class="sk-body">
+          <div class="sk sk-title"></div>
+          <div class="sk sk-title"></div>
+          <div class="sk sk-line"></div>
+          <div class="sk sk-button"></div>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

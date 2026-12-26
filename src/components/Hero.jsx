@@ -76,7 +76,7 @@ const Hero = () => {
       <motion.div
         initial={{ opacity: 0, y: -60 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8 }}
+        transition={{ duration: 0.4 }}
         className="z-10 flex flex-[1_1_40rem] flex-col items-center gap-8 text-center md:items-start md:text-left"
       >
         <h2 className="text-[3.6rem] md:text-[5rem] font-extrabold text-[#002057] leading-tight">
@@ -129,14 +129,15 @@ const Hero = () => {
       <motion.div
         initial={{ opacity: 0, y: -80 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.9, delay: 0.15 }}
+        transition={{ duration: 0.4 }}
         className="flex-[1_1_40rem] z-10"
       >
         <img
           src={assets.hero}
           alt="hero"
+          fetchPriority="high"
           draggable={false}
-          className="mx-auto mt-12 w-[80%] max-w-100 rounded-full shadow-[0_2px_10px_rgba(0,0,0,0.25)] transition-all duration-300 hover:shadow-[0_8px_20px_rgba(0,0,0,0.35)] md:ml-24 md:mt-0 md:w-[78%] md:max-w-150"
+          className="mx-auto mt-12 aspect-square bg-[#e3e6ee] w-[80%] max-w-100 rounded-full shadow-[0_2px_10px_rgba(0,0,0,0.25)] transition-all duration-300 hover:shadow-[0_8px_20px_rgba(0,0,0,0.35)] md:ml-24 md:mt-0 md:w-[78%] md:max-w-150"
         />
       </motion.div>
     </section>

@@ -65,6 +65,7 @@ const Contact = () => {
           <img
             src={assets.contact}
             alt="contact"
+            loading="lazy"
             className="w-[60%] md:w-[80%] max-w-90 object-contain"
           />
         </div>
