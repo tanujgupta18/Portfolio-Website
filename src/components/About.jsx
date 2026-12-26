@@ -38,7 +38,7 @@ const About = () => {
         </p>
 
         <div className="mt-10 flex flex-col gap-4">
-          <p className="text-[1.5rem] md:text-[1.6rem]">
+          <p className="text-[1.5rem] md:text-[1.6rem] wrap-anywhere">
             <span className="font-bold text-[#011aff]">Email :</span>{" "}
             tanujgupta1872003@gmail.com
           </p>
