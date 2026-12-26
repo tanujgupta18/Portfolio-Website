@@ -72,7 +72,8 @@ const Projects = () => {
             <img
               src={assets[project.image]}
               alt={project.title}
-              className="h-70 md:h-75 w-full object-cover transition duration-1200 hover:scale-[1.04]"
+              loading="lazy"
+              className="h-70 md:h-75 w-full bg-white/10 object-cover transition duration-1200 hover:scale-[1.04]"
             />
 
             <div className="p-6 md:p-8">
@@ -114,7 +115,6 @@ const Projects = () => {
       <div className="mt-16 md:mt-20 flex justify-center">
         <Link
           to="/projects"
-          onClick={() => window.scrollTo({ top: 0 })}
           className="inline-flex items-center gap-3 rounded-full bg-[#ffe600] px-8 md:px-12 py-4 md:py-5 text-[1.4rem] md:text-[1.6rem] font-bold text-black transition duration-300 hover:scale-[1.05]"
         >
           View All

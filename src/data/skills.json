@@ -13,7 +13,7 @@
   },
   {
     "name": "ExpressJS",
-    "icon": "https://img.icons8.com/color/48/express-js.png"
+    "icon": "https://cdn.simpleicons.org/express/ffffff"
   },
   {
     "name": "JavaScript",
@@ -25,7 +25,7 @@
   },
   {
     "name": "Django",
-    "icon": "https://img.icons8.com/color/48/000000/django.png"
+    "icon": "https://cdn.simpleicons.org/django/44B78B"
   },
   {
     "name": "HTML5",
@@ -61,7 +61,7 @@
   },
   {
     "name": "LangChain",
-    "icon": "https://cdn.simpleicons.org/langchain/1C3C3C"
+    "icon": "https://cdn.simpleicons.org/langchain/ffffff"
   },
   {
     "name": "PostgreSQL",

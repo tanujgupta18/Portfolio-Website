@@ -57,11 +57,12 @@ const Skills = () => {
             <motion.div
               variants={item}
               key={skill.name}
-              className="rounded-4xl border border-white/10 bg-white/6 p-8 text-center shadow-[0_10px_25px_rgba(0,0,0,0.25)] backdrop-blur-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#4c74ff] hover:bg-[#18338f] hover:shadow-[0_18px_45px_rgba(34,90,255,0.25)]"
+              className="rounded-4xl border border-white/10 bg-white/6 px-2 py-8 text-center shadow-[0_10px_25px_rgba(0,0,0,0.25)] backdrop-blur-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#4c74ff] hover:bg-[#18338f] hover:shadow-[0_18px_45px_rgba(34,90,255,0.25)]"
             >
               <img
                 src={skill.icon}
                 alt={skill.name}
+                loading="lazy"
                 className="mx-auto h-12.5 w-12.5 md:h-14.5 md:w-14.5 object-contain"
               />
 
